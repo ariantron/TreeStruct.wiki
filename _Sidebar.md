@@ -1,3 +1,3 @@
 * shof
   * weffwe
-    * [jli](google.com)
+    * [jli](/page-1)
