@@ -1,3 +1,3 @@
 * shof
   * weffwe
-    * [jli](page-1)
+    * [jli](/ariantron/TreeStruct/wiki/page-1)
